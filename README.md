@@ -1,70 +1,144 @@
-> [!IMPORTANT]
-> Bloxstrap is now known as Corestrap as of November 28th 2026. [Learn more](https://corestrap.app/newsletter/2026-11-28-bloxstrap-is-now-corestrap/)
+ <div align="center">
 
-> [!CAUTION]
-> The only official places to download Corestrap are this GitHub repository and [corestrap.app](https://corestrap.app). Any other websites offering downloads or claiming to be us are not us.
+# STRYDE
 
-> [!IMPORTANT]
-> Corestrap is currently under maintenance mode and is not actively being developed. Issues and pull requests will not be actively reviewed.
+### THE NEXT STEP IN ROBLOX BOOTSTRAPPING.
 
-<p align="center">
-    <img src="https://github.com/selvoxel/corestrap/raw/main/Images/Corestrap_Wordmark_White_96.png#gh-dark-mode-only" width="380">
-    <img src="https://github.com/selvoxel/corestrap/raw/main/Images/Corestrap_Wordmark_Black_96.png#gh-light-mode-only" width="380">
-</p>
+**CORESTRAP, REENGINEERED.**
 
-<div align="center">
+A C# and native C++ powered evolution of Corestrap, built to bring deeper customization, native system integration, and performance-focused engineering to Roblox.
 
-[![License][shield-repo-license]][repo-license]
-[![GitHub Workflow Status][shield-repo-workflow]][repo-actions]
-[![Crowdin][shield-crowdin-status]][crowdin-project]
-[![Downloads][shield-repo-releases]][repo-releases]
-[![Version][shield-repo-latest]][repo-latest]
-[![Discord][shield-discord-server]][discord-invite]
-[![lol][shield-tenor-meme]][tenor-gif]
+<br>
+
+![Windows](https://img.shields.io/badge/WINDOWS-11-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-NATIVE-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-CORE-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+![MIT](https://img.shields.io/badge/LICENSE-MIT-00C853?style=for-the-badge)
+
+<br>
+
+[**SOURCE CODE**](https://github.com/iMoondy/corestrap) · [**ISSUES**](https://github.com/iMoondy/corestrap/issues) · [**RELEASES**](https://github.com/iMoondy/corestrap/releases)
 
 </div>
 
-----
+---
 
-Corestrap (formerly known as Bloxstrap) is a third-party replacement for the standard Roblox bootstrapper, providing additional useful features and improvements.
+> [!IMPORTANT]
+> Stryde is an independent fork of Corestrap, formerly known as Bloxstrap. It is not an official Corestrap release.
 
-- [Frequently Asked Questions](https://corestrap.app/faq)
-- [Wiki](https://corestrap.app/wiki)
-- [Help](https://corestrap.app/wiki/help)
+> [!CAUTION]
+> Only download Stryde from this repository and its official GitHub Releases. Unofficial websites distributing Stryde are not affiliated with this project.
 
-## Download and Install
+> [!NOTE]
+> Stryde is under active development. Features, native integrations, and performance improvements are subject to change.
 
-You can download Corestrap from our website at [corestrap.app](https://corestrap.app). Alternatively, you can download directly from the [releases published here](https://github.com/selvoxel/corestrap/releases/latest).
+## ⚡ What is Stryde?
 
-## Development and building
+Stryde is a modified version of **Corestrap (formerly Bloxstrap)**, designed to take the Roblox bootstrapping experience further through native C++ integration and additional system-level capabilities.
 
-All information for developing Corestrap is available at [https://corestrap.app/wiki/developers/building-from-source/](https://corestrap.app/wiki/developers/building-from-source/).
+The project builds upon Corestrap's existing functionality while introducing a native development layer written in C++.
 
-Corestrap's code is permissively licensed under the MIT license, and is designed for ease of adaptability to custom projects (well that was the original intention years ago, good luck with it in practice :P).
+The idea is simple: combine the flexibility of the existing .NET ecosystem with the control and capabilities of native Windows development.
 
-## Code
+Stryde aims to provide a more customizable, efficient, and technically advanced Roblox bootstrapper.
 
-Corestrap uses the [WPF UI](https://github.com/lepoco/wpfui) library for the user interface design; we currently use and maintain our own (very outdated) fork at [selvoxel/wpfui](https://github.com/selvoxel/wpfui).
+## 🚀 Features and objectives
 
+| Component | Description |
+|:--|:--|
+| ⚡ Native C++ | Native components for performance-sensitive operations. |
+| 🧠 Optimized execution | Improve efficiency across selected application operations. |
+| 🎛️ Advanced customization | Extend the existing Corestrap customization experience. |
+| 🖥️ Windows integration | Explore deeper native Windows functionality. |
+| 🔧 Modular architecture | Keep native and managed components organized. |
+| 📊 Performance profiling | Measure and optimize actual application performance. |
 
-[shield-repo-license]:  https://img.shields.io/github/license/selvoxel/corestrap
-[shield-repo-workflow]: https://img.shields.io/github/actions/workflow/status/selvoxel/corestrap/ci-release.yml?branch=main&label=builds
-[shield-repo-releases]: https://img.shields.io/github/downloads/selvoxel/corestrap/latest/total?color=981bfe
-[shield-repo-latest]:   https://img.shields.io/github/v/release/selvoxel/corestrap?color=7a39fb
+*Features listed as objectives may still be under development.*
 
-[shield-crowdin-status]: https://badges.crowdin.net/bloxstrap/localized.svg
-[shield-discord-server]: https://img.shields.io/discord/1099468797410283540?logo=discord&logoColor=white&label=discord&color=4d3dff
-[shield-tenor-meme]:     https://img.shields.io/badge/mom_made-pizza_rolls-orange
+## 🏎️ Native performance
 
-[repo-license]:  https://github.com/selvoxel/corestrap/blob/main/LICENSE
-[repo-actions]:  https://github.com/selvoxel/corestrap/actions
-[repo-releases]: https://github.com/selvoxel/corestrap/releases
-[repo-latest]:   https://github.com/selvoxel/corestrap/releases/latest
+C++ is a major part of Stryde's development direction.
 
-[crowdin-project]: https://crowdin.com/project/bloxstrap
-[discord-invite]:  https://discord.gg/nKjV3mGq6R
-[tenor-gif]:       https://media.tenor.com/FIkSGbGycmAAAAAd/manly-roblox.gif
+Instead of relying exclusively on managed code, Stryde introduces the possibility of moving selected operations into native components.
 
-## Code signing policy
+This creates opportunities for:
 
-Thanks to [SignPath.io](https://signpath.io/) for providing a free code signing service, and the [SignPath Foundation](https://signpath.org/) for providing the free code signing certificate.
+- Lower-overhead native execution.
+- More direct Windows API integration.
+- Efficient performance-critical operations.
+- Better control over memory and resource management.
+- Further optimization through profiling and benchmarking.
+
+**Performance improvements are measured, not assumed.**
+
+Stryde does not promise arbitrary Roblox FPS increases. Actual results depend on the implementation and the operation being optimized.
+
+## ⚙️ Technology stack
+
+<div align="center">
+
+| Technology | Purpose |
+|:--:|:--|
+| ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | Native components |
+| ![C#](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white) | Core application |
+| ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) | Managed runtime |
+| ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) | Target platform |
+| ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square) | User interface |
+
+</div>
+
+Stryde builds on Corestrap's existing WPF-based application and its WPF UI foundation, while developing additional native capabilities.
+
+## 📥 Download and installation
+
+Official releases will be published through this repository.
+
+**[→ View Stryde Releases](https://github.com/iMoondy/corestrap/releases)**
+
+If no release is available, Stryde is not yet distributed as a ready-to-install build.
+
+## 🛠️ Development and building
+
+Stryde is based on the Corestrap codebase.
+
+For the original build documentation, see:
+
+**[Corestrap — Building from source](https://corestrap.app/wiki/developers/building-from-source/)**
+
+Development takes place in the Stryde repository:
+
+**[github.com/iMoondy/corestrap](https://github.com/iMoondy/corestrap)**
+
+## 🧬 Origins and acknowledgements
+
+Stryde would not exist without the work behind Bloxstrap and Corestrap.
+
+This project builds upon the original open-source codebase maintained by its respective contributors.
+
+Special thanks to:
+
+- [Corestrap](https://github.com/selvoxel/corestrap) — Original project and foundation.
+- [WPF UI](https://github.com/lepoco/wpfui) — User interface framework.
+- [Microsoft](https://github.com/dotnet) — .NET ecosystem and development tools.
+
+Stryde is an independent project and is not affiliated with Roblox Corporation or the Corestrap maintainers.
+
+## 📜 License
+
+Stryde retains the MIT licensing of its upstream codebase, subject to the terms of the repository's [LICENSE](https://github.com/iMoondy/corestrap/blob/main/LICENSE).
+
+---
+
+<div align="center">
+
+### ENGINEERED DIFFERENTLY.
+
+**STRYDE**
+
+<sub>Native performance. Greater control. Built to evolve.</sub>
+
+<br>
+
+[GitHub Repository](https://github.com/iMoondy/corestrap)
+
+</div>
